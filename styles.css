@@ -477,6 +477,40 @@ h1, h2, h3, h4 {
   gap: 0.8rem;
 }
 
+/* Social Icon Tiles (matching screenshot) */
+.social-tiles {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.social-tile {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+  transition: transform 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.social-tile svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social-tile:hover,
+.social-tile:focus-visible {
+  transform: translateY(-3px);
+  color: var(--text);
+  border-color: var(--accent);
+  background: var(--surface-2);
+  outline: none;
+}
+
 /* Studio Card */
 .studio-card {
   background: var(--surface);
@@ -559,25 +593,51 @@ h1, h2, h3, h4 {
   color: var(--text-muted);
 }
 
-/* Kinetic Marquee */
-.marquee-wrap {
+/* Tech Stack Logo Strip (matching screenshot) */
+.tech-strip-wrap {
   margin-top: 4rem;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: var(--surface);
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
   overflow: hidden;
-  padding: 0.95rem 0;
+  padding: 1.35rem 0;
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 }
 
-.marquee-track {
+.tech-strip-track {
   display: flex;
-  gap: 1.5rem;
+  align-items: center;
+  gap: 3.5rem;
   width: max-content;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
+  animation: marquee 30s linear infinite;
+}
+
+.tech-strip-wrap:hover .tech-strip-track {
+  animation-play-state: paused;
+}
+
+.tech-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
   color: var(--text-muted);
-  animation: marquee 28s linear infinite;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tech-item:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+.tech-item svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
 }
 
 @keyframes marquee {
