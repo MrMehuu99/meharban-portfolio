@@ -175,6 +175,72 @@
         'Specialized in skin retouching, background removal, and high-end photo editing using Photoshop.'
       ],
       tags: ['Canva', 'Adobe Photoshop (6+ yrs)', 'CorelDRAW', 'Brand Identity']
+    },
+    'yt-automation': {
+      category: 'PYTHON • AUTOMATION',
+      title: 'YouTube Automation & Upload Pipeline',
+      period: '2026',
+      desc: 'Modular Python workflow that automates YouTube content research, script generation, voiceover synthesis, video assembly, and OAuth-authenticated uploads.',
+      bullets: [
+        'Automated end-to-end video production pipeline using Python and YouTube Data API v3.',
+        'Integrated OAuth 2.0 credential handling and health checks for reliable unattended publishing.'
+      ],
+      tags: ['Python', 'YouTube Data API', 'OAuth 2.0', 'Automation']
+    },
+    'local-restaurant': {
+      category: 'WEB DEVELOPMENT',
+      title: 'Local Retail & Restaurant Booking Site',
+      period: '2024',
+      desc: 'Mobile-first business landing page engineered for local restaurants and retail shops to convert visitors into direct bookings and WhatsApp orders.',
+      bullets: [
+        'Built responsive menu showcase, interactive reservation form in PHP, and instant WhatsApp CTA.',
+        'Optimized layout speed and mobile typography for seamless smartphone browsing.'
+      ],
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'Mobile-First']
+    },
+    'fiverr-branding': {
+      category: 'BRANDING • FIVERR',
+      title: 'Fiverr Brand Identity & Logo Suite',
+      period: '2020 – Present',
+      desc: 'Complete brand identity packages delivered for startups, creators, and small businesses on Fiverr.',
+      bullets: [
+        'Crafted scalable vector logos, color palettes, typography pairings, and social media kits.',
+        'Combined CorelDRAW precision vectors with Photoshop mockups for client-ready presentations.'
+      ],
+      tags: ['CorelDRAW', 'Adobe Photoshop', 'Canva', 'Logo Design']
+    },
+    'meta-funnel': {
+      category: 'PERFORMANCE ADS',
+      title: 'E-Commerce Festive Meta Ads Funnel',
+      period: '2023 – Present',
+      desc: 'Full-funnel paid social advertising campaigns combining high-impact creatives with targeted Meta & Google Ads management.',
+      bullets: [
+        'Designed A/B tested carousel & story creatives tailored to festive and local promotions.',
+        'Managed audience targeting, retargeting, and budget pacing via Meta Business Suite.'
+      ],
+      tags: ['Meta Business Suite', 'Facebook Ads', 'Instagram Ads', 'Google Ads']
+    },
+    'photo-retouch': {
+      category: 'ADOBE PHOTOSHOP',
+      title: 'Studio Photo Retouching & Cutout',
+      period: '6+ Years Craft',
+      desc: 'Commercial-grade photo editing service specializing in natural skin retouching, product cutouts, and color grading.',
+      bullets: [
+        '6+ years of hands-on Adobe Photoshop mastery for portraits, thumbnails, and product catalogs.',
+        'Clean hair-masking background removal and balanced studio lighting adjustments.'
+      ],
+      tags: ['Adobe Photoshop', 'Skin Retouching', 'Background Removal', 'Color Grading']
+    },
+    'saas-dashboard': {
+      category: 'UI/UX • FRONTEND',
+      title: 'Interactive Agency Analytics Dashboard',
+      period: '2025',
+      desc: 'Modern responsive web dashboard UI built to visualize marketing KPIs, client campaigns, and traffic trends cleanly across devices.',
+      bullets: [
+        'Designed dark and light theme modes with accessible contrast and fluid CSS Grid cards.',
+        'Implemented interactive filters and lightweight vanilla JavaScript state management.'
+      ],
+      tags: ['HTML5', 'CSS Grid', 'JavaScript', 'UI/UX']
     }
   };
 

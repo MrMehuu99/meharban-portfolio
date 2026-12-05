@@ -991,6 +991,156 @@ h1, h2, h3, h4 {
   letter-spacing: 0.05em;
 }
 
+/* Additional Project Mockups */
+.mock-pipeline {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pipe-node {
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.pipe-node.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.pipe-arrow {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.mock-cta-pill {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.mock-palette {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 8px;
+  justify-items: center;
+}
+
+.swatch {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.swatch.s1 { background: var(--accent); }
+.swatch.s2 { background: var(--accent-2); }
+.swatch.s3 { background: #f43f5e; }
+
+.swatch-label {
+  grid-column: 1 / -1;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.mock-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.metric-pill {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.metric-pill.highlight {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.mock-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 78%;
+  height: 86px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.split-half {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.split-half.before {
+  background: var(--surface);
+  color: var(--text-muted);
+}
+
+.split-half.after {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 25%, var(--surface)), color-mix(in srgb, var(--accent-2) 25%, var(--surface)));
+  color: var(--text);
+}
+
+.mock-dash {
+  width: 78%;
+  height: 92px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.dash-bars {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: end;
+  gap: 8px;
+}
+
+.dash-bars span {
+  display: block;
+  border-radius: 5px 5px 2px 2px;
+  background: var(--accent);
+  opacity: 0.85;
+}
+
+[data-theme="light"] .dash-bars span {
+  background: var(--accent-2);
+}
+
 /* Journey Grid */
 .journey-grid {
   display: grid;
