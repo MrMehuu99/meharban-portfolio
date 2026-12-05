@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meharban Ahmad — Web Developer, Graphic Designer &amp; Digital Marketer</title>
+  <meta name="description" content="Portfolio of Meharban Ahmad — MCA graduate, Web & Frontend Developer, Graphic Designer (6+ yrs Photoshop), and Digital Marketer from Hazaribagh, Jharkhand." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Grid & Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Meharban Ahmad Home">
+        <span class="brand-mark">MA</span>
+        <span class="brand-text">Meharban<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark theme" title="Switch Theme">
+          <span class="theme-icon" id="themeIcon">☀</span>
+          <span class="theme-label">Mode</span>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary hide-sm">Hire Me</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#work" class="mobile-link">Selected Work</a>
+      <a href="#experience" class="mobile-link">Experience &amp; Education</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+    <div class="mobile-meta">
+      <p class="mono-label">Hazaribagh, Jharkhand</p>
+      <a href="mailto:ameharban87@gmail.com">ameharban87@gmail.com</a>
+      <a href="tel:+916206038756">+91 6206038756</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Available for Freelance &amp; Web Developer Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Crafting <span class="highlight-stroke">Digital</span><br />
+            Experiences That<br />
+            <span class="typed-wrap"><span id="roleDynamic">Code, Design &amp; Convert</span><span class="caret">_</span></span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Meharban Ahmad</strong> — an MCA graduate &amp; multidisciplinary creator from
+            <strong>Hazaribagh, Jharkhand</strong>. Since 2018, I've combined
+            <strong>Frontend Engineering</strong>, <strong>6+ yrs of Graphic Design</strong>, and
+            <strong>Performance Marketing</strong> to build high-impact websites and brands.
+          </p>
+
+          <!-- Unique Interactive Persona Lens -->
+          <div class="lens-bar" role="group" aria-label="Filter portfolio focus by discipline">
+            <span class="mono-label">Focus Lens:</span>
+            <button class="lens-btn active" data-lens="all">All Disciplines</button>
+            <button class="lens-btn" data-lens="web">Web &amp; Frontend</button>
+            <button class="lens-btn" data-lens="design">Graphic Design</button>
+            <button class="lens-btn" data-lens="marketing">Digital Marketing</button>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">Explore Projects <span aria-hidden="true">↗</span></a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+            <button class="btn btn-ghost copy-btn" data-copy="ameharban87@gmail.com" title="Copy email address">
+              <span class="copy-text">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Unique Interactive Studio Card -->
+        <aside class="hero-card reveal" aria-label="Creator Profile Summary">
+          <div class="studio-card">
+            <div class="studio-card-top">
+              <span class="mono-tag">ID // MA-2026</span>
+              <span class="mono-tag tag-accent">MCA &bull; BCA</span>
+            </div>
+
+            <div class="avatar-monogram">
+              <svg viewBox="0 0 120 120" class="monogram-svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="var(--accent)" />
+                    <stop offset="100%" stop-color="var(--accent-2)" />
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="54" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="8 6" />
+                <circle cx="60" cy="60" r="44" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1.5" />
+                <text x="60" y="69" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="34" fill="var(--text)">MA</text>
+              </svg>
+              <div class="avatar-info">
+                <h2>Meharban Ahmad</h2>
+                <p>Web Dev &bull; UI/UX &bull; Brand &amp; Ads</p>
+              </div>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-box">
+                <span class="stat-num" data-count="7">7+</span>
+                <span class="stat-label">Yrs Freelancing</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-count="100">100+</span>
+                <span class="stat-label">YT Thumbnails</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-count="6">6+</span>
+                <span class="stat-label">Yrs Photoshop</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num">Fiverr</span>
+                <span class="stat-label">Global Clients</span>
+              </div>
+            </div>
+
+            <div class="card-footer-strip">
+              <span>HTML5 &bull; CSS3 &bull; JS &bull; PHP</span>
+              <span>Photoshop &bull; Meta Ads</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Kinetic Marquee -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>RESPONSIVE WEB DESIGN</span><span>&diams;</span>
+          <span>FRONTEND DEVELOPMENT</span><span>&diams;</span>
+          <span>ADOBE PHOTOSHOP</span><span>&diams;</span>
+          <span>CORELDRAW &amp; CANVA</span><span>&diams;</span>
+          <span>META &amp; GOOGLE ADS</span><span>&diams;</span>
+          <span>YOUTUBE THUMBNAILS</span><span>&diams;</span>
+          <span>PHP &amp; JAVASCRIPT</span><span>&diams;</span>
+          <span>RESPONSIVE WEB DESIGN</span><span>&diams;</span>
+          <span>FRONTEND DEVELOPMENT</span><span>&diams;</span>
+          <span>ADOBE PHOTOSHOP</span><span>&diams;</span>
+          <span>CORELDRAW &amp; CANVA</span><span>&diams;</span>
+          <span>META &amp; GOOGLE ADS</span><span>&diams;</span>
+          <span>YOUTUBE THUMBNAILS</span><span>&diams;</span>
+          <span>PHP &amp; JAVASCRIPT</span><span>&diams;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / CAREER OBJECTIVE -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">01 / PROFILE</span>
+          <h2>Where Clean Code Meets Visual Storytelling</h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="bento-card bento-wide reveal">
+            <h3>Career Objective</h3>
+            <p class="lead-text">
+              Motivated <strong>MCA graduate</strong> specializing in Web Development and Frontend Design, with additional expertise in Graphic Design and Digital Marketing. Proficient in <strong>HTML5, CSS3, JavaScript, PHP, and UI/UX principles</strong>. Seeking a Web Developer role where I can build responsive, high-performance websites and contribute to impactful digital products.
+            </p>
+            <div class="pill-row">
+              <span class="pill">Mobile-First UI/UX</span>
+              <span class="pill">Brand Identity</span>
+              <span class="pill">Performance Ads</span>
+              <span class="pill">Continuous Learner</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="mono-tag">EXTRA-CURRICULAR</span>
+            <h3>Beyond the Screen</h3>
+            <ul class="clean-list">
+              <li><strong>Active Freelancer:</strong> Continuously sharpening web &amp; design craft since 2018.</li>
+              <li><strong>Tech Blogging:</strong> Writing about web development, design trends &amp; digital marketing.</li>
+              <li><strong>Fashion &amp; Visual Arts:</strong> Passionate about creative aesthetics and composition.</li>
+              <li><strong>Always Learning:</strong> Following modern UI/UX, JS frameworks &amp; ad-tech.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS BENTO MATRIX -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">02 / CAPABILITIES</span>
+          <h2>Multidisciplinary Toolkit</h2>
+          <p class="section-sub">Use the Focus Lens above or click a category below to inspect tools.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Web &amp; Frontend Dev</h3>
+            <p>Responsive, mobile-first websites, landing pages, business sites, portfolios &amp; contact forms.</p>
+            <div class="tag-cloud">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>UI/UX</span><span>Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="design">
+            <div class="skill-icon">◈</div>
+            <h3>Graphic Design &amp; Editing</h3>
+            <p>Logos, brand identity, 100+ YouTube thumbnails, skin retouching &amp; background removal.</p>
+            <div class="tag-cloud">
+              <span>Adobe Photoshop (6+ yrs)</span><span>CorelDRAW</span><span>Canva</span><span>Logo Design</span><span>Retouching</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="marketing">
+            <div class="skill-icon">↗</div>
+            <h3>Digital Marketing</h3>
+            <p>Targeted ad campaigns, promotional creatives, and conversion-focused social media growth.</p>
+            <div class="tag-cloud">
+              <span>Facebook Ads</span><span>Instagram Ads</span><span>Google AdWords</span><span>Meta Business Suite</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="web">
+            <div class="skill-icon">{ }</div>
+            <h3>Programming &amp; Office</h3>
+            <p>Strong computer science fundamentals from BCA &amp; MCA alongside business operations tools.</p>
+            <div class="tag-cloud">
+              <span>Java</span><span>Python</span><span>C++</span><span>Tally ERP</span><span>MS Office</span><span>Data Entry</span><span>Blogging</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK / PROJECTS -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">03 / SELECTED WORK</span>
+          <h2>Projects &amp; Client Deliverables</h2>
+          <p class="section-sub">Click any project card to open the full case breakdown.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="web" data-project="business-web" tabindex="0" role="button" aria-label="View Business Website Design and Development case study">
+            <div class="project-visual visual-web">
+              <div class="mock-browser">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-body">
+                  <div class="mock-bar w-60"></div>
+                  <div class="mock-bar w-90"></div>
+                  <div class="mock-boxes"><div></div><div></div><div></div></div>
+                </div>
+              </div>
+              <span class="project-year">2023 – Present</span>
+            </div>
+            <div class="project-info">
+              <span class="mono-tag">WEB DEVELOPMENT</span>
+              <h3>Business Website Design &amp; Development</h3>
+              <p>Complete business websites with custom landing pages, contact forms, and responsive UI/UX layouts for clients.</p>
+              <div class="tag-cloud">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="web" data-project="personal-portfolio" tabindex="0" role="button" aria-label="View Personal Portfolio Website case study">
+            <div class="project-visual visual-ui">
+              <div class="mock-mobile-desk">
+                <div class="desk-frame">
+                  <div class="mock-bar w-50"></div>
+                  <div class="mock-bar w-80"></div>
+                </div>
+                <div class="phone-frame">
+                  <div class="mock-bar w-70"></div>
+                </div>
+              </div>
+              <span class="project-year">2022 – Present</span>
+            </div>
+            <div class="project-info">
+              <span class="mono-tag">FRONTEND UI/UX</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>Fully responsive personal portfolio built mobile-first with smooth animations and clean UI/UX architecture.</p>
+              <div class="tag-cloud">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Mobile-First</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="marketing" data-project="social-ads" tabindex="0" role="button" aria-label="View Social Media Ad Campaign Design case study">
+            <div class="project-visual visual-ads">
+              <div class="mock-ad-card">
+                <div class="ad-badge">SPONSORED &bull; CTR +</div>
+                <div class="ad-lines">
+                  <div class="mock-bar w-70"></div>
+                  <div class="mock-bar w-50"></div>
+                </div>
+              </div>
+              <span class="project-year">2022 – Present</span>
+            </div>
+            <div class="project-info">
+              <span class="mono-tag">DIGITAL MARKETING</span>
+              <h3>Social Media Ad Campaign Design</h3>
+              <p>High-converting ad creatives, banners, and Meta Ads Manager campaigns boosting visibility for local businesses.</p>
+              <div class="tag-cloud">
+                <span>Photoshop</span><span>CorelDRAW</span><span>Facebook Ads Manager</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="design" data-project="yt-design" tabindex="0" role="button" aria-label="View YouTube Thumbnail and Graphic Design Projects case study">
+            <div class="project-visual visual-design">
+              <div class="mock-thumb-stack">
+                <div class="thumb-layer t1">100+</div>
+                <div class="thumb-layer t2">THUMBNAILS &amp; LOGOS</div>
+              </div>
+              <span class="project-year">2018 – Present</span>
+            </div>
+            <div class="project-info">
+              <span class="mono-tag">GRAPHIC DESIGN</span>
+              <h3>YouTube Thumbnail &amp; Brand Identity</h3>
+              <p>100+ YouTube thumbnails, logos, brand kits, skin retouching, and precision background removal for Fiverr &amp; direct clients.</p>
+              <div class="tag-cloud">
+                <span>Canva</span><span>Photoshop</span><span>CorelDRAW</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE, EDUCATION & CERTIFICATIONS -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">04 / JOURNEY</span>
+          <h2>Experience, Education &amp; Credentials</h2>
+        </div>
+
+        <div class="journey-grid">
+          <!-- Left: Freelance & Education -->
+          <div class="timeline-col reveal">
+            <h3 class="col-title">Experience &amp; Academics</h3>
+
+            <div class="timeline-item">
+              <span class="tl-date">2018 – Present</span>
+              <h4>Freelance Web Developer, Graphic Designer &amp; Digital Marketer</h4>
+              <p class="tl-org">Fiverr &amp; Independent Clients</p>
+              <ul class="clean-list">
+                <li>Built complete business websites, landing pages, and responsive layouts with HTML5, CSS3, JS &amp; PHP.</li>
+                <li>Managed Facebook &amp; Instagram ad campaigns to grow client online presence and sales.</li>
+                <li>Delivered logos, brand identities, 100+ YouTube thumbnails, skin retouching &amp; photo editing.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-date">2023 – 2025</span>
+              <h4>Master of Computer Applications (MCA)</h4>
+              <p class="tl-org">IT &amp; Computer Science &mdash; AISECT University, Hazaribagh</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-date">2020 – 2023</span>
+              <h4>Bachelor of Computer Applications (BCA)</h4>
+              <p class="tl-org">Computer Science &amp; Technology &mdash; AISECT University, Hazaribagh</p>
+            </div>
+          </div>
+
+          <!-- Right: Certifications -->
+          <div class="cert-col reveal">
+            <h3 class="col-title">Certifications &amp; Training</h3>
+            <div class="cert-list">
+              <div class="cert-card">
+                <span class="cert-badge">WEB</span>
+                <div>
+                  <h4>Web Development (HTML, CSS, JavaScript, PHP)</h4>
+                  <p>Academic Curriculum, AISECT University</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <span class="cert-badge">UI/UX</span>
+                <div>
+                  <h4>UI/UX &amp; Responsive Web Design</h4>
+                  <p>Academic Curriculum, AISECT University</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <span class="cert-badge">ADS</span>
+                <div>
+                  <h4>Google AdWords / Google Ads</h4>
+                  <p>Digital Advertising (Academic)</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <span class="cert-badge">META</span>
+                <div>
+                  <h4>Facebook Ads &amp; Instagram Marketing</h4>
+                  <p>Meta Business Suite (Academic)</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <span class="cert-badge">PS</span>
+                <div>
+                  <h4>Adobe Photoshop</h4>
+                  <p>Academic + 6+ Years Hands-on Practice</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <span class="cert-badge">GFX</span>
+                <div>
+                  <h4>CorelDRAW &amp; Canva</h4>
+                  <p>Graphic Design (Academic)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <div class="contact-info">
+            <span class="mono-label">05 / GET IN TOUCH</span>
+            <h2>Let's Build Something Impactful</h2>
+            <p>Looking for a Web Developer, Frontend Designer, Graphic Designer, or Digital Marketer? Reach out directly or send a quick brief.</p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="mono-tag">EMAIL</span>
+                <a href="mailto:ameharban87@gmail.com">ameharban87@gmail.com</a>
+                <button class="mini-copy copy-btn" data-copy="ameharban87@gmail.com">Copy</button>
+              </div>
+              <div class="contact-item">
+                <span class="mono-tag">PHONE / WHATSAPP</span>
+                <a href="tel:+916206038756">+91 6206038756</a>
+                <button class="mini-copy copy-btn" data-copy="+916206038756">Copy</button>
+              </div>
+              <div class="contact-item">
+                <span class="mono-tag">LOCATION</span>
+                <span>Hazaribagh, Jharkhand, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="Web Development">Web / Frontend Development</option>
+                <option value="Graphic Design">Graphic Design / YouTube Thumbnails</option>
+                <option value="Digital Marketing">Facebook / Instagram / Google Ads</option>
+                <option value="Full-Time Role">Full-Time Developer Role</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your website, design, or campaign goals..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Inquiry ↗</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow">2026</span> <strong>Meharban Ahmad</strong>. Designed &amp; coded with precision.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <span class="mono-tag" id="modalCategory">CATEGORY</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-period" id="modalPeriod">2023 – Present</p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <h4>Key Highlights</h4>
+      <ul class="clean-list" id="modalBullets"></ul>
+      <h4>Technologies &amp; Tools</h4>
+      <div class="tag-cloud" id="modalTags"></div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modalCta">Request Similar Work ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
